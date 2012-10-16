@@ -1,0 +1,1 @@
+Welcome to the golden-ratio.el wiki!
