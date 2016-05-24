@@ -23,7 +23,7 @@ Work with ediff and helm
 ;;        ediff-this-buffer-ediff-sessions
 ;;        (prog1 t (balance-windows))))
 ;;
-;; However I this the following has the desired effect, and without
+;; However I think the following has the desired effect, and without
 ;; messing with the ediff control buffer:
 ;;
 (add-hook 'ediff-startup-hook 'my-ediff-startup-hook)
